@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02",
+ "fetched_at": "2026-12-04",
  "companies": {
   "highradius": [
    {
@@ -65,7 +65,7 @@
    {
     "title": "Forward Deployed Architect II",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7811494003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7807746003",
     "updated": "2026-11-26"
    },
    {
@@ -77,14 +77,14 @@
    {
     "title": "Forward Deployed Architect II",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7608479003",
-    "updated": "2026-09-24"
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7811494003",
+    "updated": "2026-11-26"
    },
    {
     "title": "Forward Deployed Architect II",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7807746003",
-    "updated": "2026-11-26"
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7608479003",
+    "updated": "2026-09-24"
    },
    {
     "title": "Forward Deployed Engineer (AP)",
@@ -101,13 +101,13 @@
    {
     "title": "Forward Deployed Engineer II",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7705552003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7700843003",
     "updated": "2026-11-26"
    },
    {
     "title": "Forward Deployed Engineer II",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7700843003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7705552003",
     "updated": "2026-11-26"
    },
    {
@@ -187,6 +187,12 @@
     "location": "Hyderabad, Telangana, India",
     "url": "https://www.highradius.com/about/careers-list/?gh_jid=7707598003",
     "updated": "2026-11-26"
+   },
+   {
+    "title": "Senior Legal Counsel - Contracts",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8223682003",
+    "updated": "2026-12-03"
    },
    {
     "title": "Senior Manager - Support Operations",
@@ -421,7 +427,7 @@
    {
     "title": "Senior Implementation Consultant",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7795653003",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7821167003",
     "updated": "2026-11-27"
    },
    {
@@ -433,13 +439,13 @@
    {
     "title": "Senior Implementation Consultant",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7821167003",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7958272003",
     "updated": "2026-11-27"
    },
    {
     "title": "Senior Implementation Consultant",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7958272003",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7795653003",
     "updated": "2026-11-27"
    },
    {
@@ -471,6 +477,12 @@
     "location": "Hyderabad, Telangana, India",
     "url": "https://job-boards.greenhouse.io/zenoti/jobs/7490977003",
     "updated": "2026-11-27"
+   },
+   {
+    "title": "Senior Product Specialist - SaaS Implementation",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7793410003",
+    "updated": "2026-12-03"
    },
    {
     "title": " Senior Product Specialist (SaaS Implementation and Onboarding)",
@@ -607,21 +619,9 @@
     "updated": "2026-11-30"
    },
    {
-    "title": "Manager, Analytics, Fraud, UK",
-    "location": "India, Hyderabad",
-    "url": "https://job-boards.greenhouse.io/tide/jobs/7655326003",
-    "updated": "2026-11-23"
-   },
-   {
     "title": "Manager, Commercial Services, AML, UK/EU",
     "location": "India, Hyderabad",
     "url": "https://job-boards.greenhouse.io/tide/jobs/7719644003",
-    "updated": "2026-11-23"
-   },
-   {
-    "title": "SAR Analyst, Fincrime Intelligence and Reporting, UK (6 month contract)",
-    "location": "India, Hyderabad",
-    "url": "https://job-boards.greenhouse.io/tide/jobs/8030448003",
     "updated": "2026-11-23"
    },
    {
@@ -643,14 +643,7 @@
     "updated": "2026-11-23"
    }
   ],
-  "druva": [
-   {
-    "title": "Senior Staff Software Engineer",
-    "location": "Hyderabad, Andhra Pradesh, India",
-    "url": "https://www.druva.com/why-druva/explore/careers/jobs/8720275002/?gh_jid=8720275002",
-    "updated": "2026-11-04"
-   }
-  ],
+  "druva": [],
   "cred": [
    {
     "title": "area collections manager hyderabad -flows",
@@ -4258,14 +4251,7 @@
     "updated": ""
    }
   ],
-  "hitachi": [
-   {
-    "title": "Senior Cloud – DevOps Engineer",
-    "location": "Hyderabad Telangana India",
-    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hyderabad-Telangana-India/Senior-Cloud---DevOps-Engineer_R0151080",
-    "updated": ""
-   }
-  ],
+  "hitachi": [],
   "elevance": [
    {
     "title": "US Healthcare – People Management – Lead EBA – 30841 42182 4 – JR206036",
@@ -4352,16 +4338,16 @@
     "location": "Bangalore - Koramangala / Hyderabad / Gurgaon - Ascendas / Chennai / Pune / Coimbatore",
     "url": "https://jobs.ashbyhq.com/thoughtworks/62de561f-b140-49df-97ff-33c488077598",
     "team": "Global Operations",
-    "updated": "2026-11-26"
+    "updated": "2026-12-03"
    }
   ],
   "coupa": [
    {
-    "title": "Sr. Product Manager - Supply Chain Data Platform",
-    "location": "Bangalore, India",
-    "url": "https://jobs.lever.co/coupa/83d6c2db-0807-4c1f-90d1-94a298752a75",
-    "team": "Product Management",
-    "updated": "2026-11-18"
+    "title": "Lead Software Engineer (.net)(12+ years)- 11699",
+    "location": "Hyderabad, India",
+    "url": "https://jobs.lever.co/coupa/90a7fac9-1086-4a9a-9e42-a0e9413eaa02",
+    "team": "Engineering - India",
+    "updated": "2026-07-15"
    }
   ],
   "egen": [
@@ -4718,7 +4704,11 @@
   "msd": "HTTP Error 429: Too Many Requests",
   "vanguard": "HTTP Error 429: Too Many Requests",
   "pwc": "HTTP Error 429: Too Many Requests",
+  "factset": "HTTP Error 429: Too Many Requests",
   "jnj": "HTTP Error 429: Too Many Requests",
+  "bofa": "HTTP Error 429: Too Many Requests",
+  "genpact": "HTTP Error 429: Too Many Requests",
+  "amgen": "HTTP Error 429: Too Many Requests",
   "gsk": "HTTP Error 429: Too Many Requests",
   "rtx": "HTTP Error 429: Too Many Requests",
   "statestreet": "HTTP Error 429: Too Many Requests",
@@ -4726,11 +4716,11 @@
   "evernorth": "HTTP Error 429: Too Many Requests",
   "novartis": "HTTP Error 429: Too Many Requests",
   "medtronic": "HTTP Error 429: Too Many Requests",
+  "broadridge": "HTTP Error 429: Too Many Requests",
   "broadcom": "HTTP Error 429: Too Many Requests",
   "thomsonreuters": "HTTP Error 429: Too Many Requests",
   "cadence": "HTTP Error 429: Too Many Requests",
   "salesforce": "HTTP Error 429: Too Many Requests",
-  "hitachi": "HTTP Error 429: Too Many Requests",
   "elevance": "HTTP Error 429: Too Many Requests",
   "pg": "HTTP Error 429: Too Many Requests",
   "marvell": "HTTP Error 429: Too Many Requests",
