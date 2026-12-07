@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06",
+ "fetched_at": "2026-12-07",
  "companies": {
   "highradius": [
    {
@@ -65,7 +65,13 @@
    {
     "title": "Forward Deployed Architect II",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7807746003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7608479003",
+    "updated": "2026-09-24"
+   },
+   {
+    "title": "Forward Deployed Architect II",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7811494003",
     "updated": "2026-11-26"
    },
    {
@@ -77,14 +83,8 @@
    {
     "title": "Forward Deployed Architect II",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7811494003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7807746003",
     "updated": "2026-11-26"
-   },
-   {
-    "title": "Forward Deployed Architect II",
-    "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7608479003",
-    "updated": "2026-09-24"
    },
    {
     "title": "Forward Deployed Engineer (AP)",
@@ -153,6 +153,12 @@
     "updated": "2026-11-27"
    },
    {
+    "title": "Project Manager",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8042806003",
+    "updated": "2026-12-07"
+   },
+   {
     "title": "Proprietary Content Creator - ABM II",
     "location": "Hyderabad, Telangana, India",
     "url": "https://www.highradius.com/about/careers-list/?gh_jid=7805608003",
@@ -213,12 +219,6 @@
     "updated": "2026-11-26"
    },
    {
-    "title": "Software Development Engineer - IV",
-    "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7608435003",
-    "updated": "2026-11-26"
-   },
-   {
     "title": "Solution Design Manager",
     "location": "Hyderabad, Telangana, India",
     "url": "https://www.highradius.com/about/careers-list/?gh_jid=7869565003",
@@ -260,7 +260,7 @@
     "title": "Senior Technical Courseware Developer",
     "location": "Bangalore, IND; Hyderabad, IND; Mohali, IND; Pune, IND",
     "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267167007",
-    "updated": "2026-11-30"
+    "updated": "2026-12-06"
    },
    {
     "title": "Sr. Staff Software Development Engineer - Java/Go + Distributed Systems",
@@ -271,13 +271,13 @@
    {
     "title": "Staff Software Development Engineer - Java/Go + Distributed Systems",
     "location": "Bangalore, IND; Hyderabad, IND",
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007",
+    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242480007",
     "updated": "2026-11-30"
    },
    {
     "title": "Staff Software Development Engineer - Java/Go + Distributed Systems",
     "location": "Bangalore, IND; Hyderabad, IND",
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242480007",
+    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007",
     "updated": "2026-11-30"
    }
   ],
@@ -331,6 +331,12 @@
     "location": "Hyderabad, India",
     "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8311914",
     "updated": "2026-12-01"
+   },
+   {
+    "title": "Senior Software Engineer- (Market Accelerator)",
+    "location": "Hyderabad, India",
+    "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8455661",
+    "updated": "2026-12-07"
    },
    {
     "title": "Staff Software Engineer",
@@ -427,13 +433,13 @@
    {
     "title": "Senior Implementation Consultant",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7821167003",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7799421003",
     "updated": "2026-11-27"
    },
    {
     "title": "Senior Implementation Consultant",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7799421003",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7795653003",
     "updated": "2026-11-27"
    },
    {
@@ -445,7 +451,7 @@
    {
     "title": "Senior Implementation Consultant",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7795653003",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7821167003",
     "updated": "2026-11-27"
    },
    {
@@ -487,13 +493,13 @@
    {
     "title": " Senior Product Specialist (SaaS Implementation and Onboarding)",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7751486003",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/8041094003",
     "updated": "2026-11-27"
    },
    {
     "title": " Senior Product Specialist (SaaS Implementation and Onboarding)",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/8041094003",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7751486003",
     "updated": "2026-11-27"
    },
    {
@@ -506,12 +512,6 @@
     "title": "Senior Software Engineer - Python, Data Engineering, AI",
     "location": "Hyderabad, Telangana, India",
     "url": "https://job-boards.greenhouse.io/zenoti/jobs/8004516003",
-    "updated": "2026-11-27"
-   },
-   {
-    "title": "Sr. Product Specialist - Implementation/Onboarding",
-    "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7772757003",
     "updated": "2026-11-27"
    },
    {
@@ -538,12 +538,6 @@
     "title": " AML & Prohibited Activities (Investigations) Analyst (6 months contract)",
     "location": "India, Hyderabad",
     "url": "https://job-boards.greenhouse.io/tide/jobs/6040880003",
-    "updated": "2026-11-23"
-   },
-   {
-    "title": "Analyst, Enforcement and Reporting (Fraud Reporting) - 6 month contract",
-    "location": "India, Hyderabad",
-    "url": "https://job-boards.greenhouse.io/tide/jobs/8031056003",
     "updated": "2026-11-23"
    },
    {
@@ -647,6 +641,60 @@
   "accenture": [],
   "micron": [
    {
+    "title": "Senior Engineer – Metrology Process Development",
+    "location": "Hyderabad, Phoenix Aquila India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Engineer--Metrology-Process-Development_JR118681",
+    "updated": ""
+   },
+   {
+    "title": "Staff Engineer – ESSD Validation",
+    "location": "Hyderabad, Phoenix Aquila India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Engineer---ESSD-Validation_JR110701",
+    "updated": ""
+   },
+   {
+    "title": "Staff Specialist – Global Mobility",
+    "location": "Hyderabad, Phoenix Aquila India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Specialist--Global-Mobility_JR118348",
+    "updated": ""
+   },
+   {
+    "title": "Senior Engineer – ASIC SOC DV",
+    "location": "Hyderabad, Skyview India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Skyview-India/Senior-Engineer---ASIC-SOC-DV_JR118133",
+    "updated": ""
+   },
+   {
+    "title": "Engineer – PDE Process Control Systems",
+    "location": "Hyderabad, Phoenix Aquila India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Engineer---PDE-Process-Control-Systems_JR105686",
+    "updated": ""
+   },
+   {
+    "title": "Principal Engineer – Advanced Patterning and DTCO",
+    "location": "Hyderabad, Phoenix Aquila India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Principal-Engineer---Advanced-Patterning-and-DTCO_JR119399-1",
+    "updated": ""
+   },
+   {
+    "title": "Senior Engineer – Advanced OPC Modeling – Computational Lithography",
+    "location": "Hyderabad, Phoenix Aquila India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Engineer---Advanced-OPC-Modeling---Computational-Lithography_JR119397",
+    "updated": ""
+   },
+   {
+    "title": "SENIOR STAFF PRINCIPAL ENGINEER – TD DEVICE Process Integration",
+    "location": "Hyderabad, Phoenix Aquila India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/SENIOR-STAFF-PRINCIPAL-ENGINEER--TD-DEVICE-Process-Integration_JR118292",
+    "updated": ""
+   },
+   {
+    "title": "Senior Engineer – CAD Layout Automation",
+    "location": "Hyderabad, Phoenix Aquila India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Engineer--CAD-Layout-Automation_JR117700",
+    "updated": ""
+   },
+   {
     "title": "Senior Engineer – Machine Learning and Agentic AI – Advanced Patterning",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Engineer---Machine-Learning-and-Agentic-AI--Advanced-Patterning_JR118258",
@@ -683,18 +731,6 @@
     "updated": ""
    },
    {
-    "title": "Senior Engineer – Metrology Process Development",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Engineer--Metrology-Process-Development_JR118681",
-    "updated": ""
-   },
-   {
-    "title": "Engineer",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Engineer_JR107840",
-    "updated": ""
-   },
-   {
     "title": "Staff Engineer – ASIC Design Verification",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Engineer--ASIC-Design-Verification_JR115246",
@@ -716,12 +752,6 @@
     "title": "Engineer – DDEG Design Methodology",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Engineer--DDEG-Design-Methodology_JR109041",
-    "updated": ""
-   },
-   {
-    "title": "Staff Engineer – ESSD Validation",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Engineer---ESSD-Validation_JR110701",
     "updated": ""
    },
    {
@@ -1271,12 +1301,6 @@
     "updated": ""
    },
    {
-    "title": "Staff Engineer – ASIC Gen AI",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Engineer--ASIC-Gen-AI_JR111378",
-    "updated": ""
-   },
-   {
     "title": "Staff Engineer – Physical Design",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Engineer--Physical-Design_JR113773",
@@ -1535,12 +1559,6 @@
     "updated": ""
    },
    {
-    "title": "Engineer – PDE Process Control Systems",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Engineer---PDE-Process-Control-Systems_JR105686",
-    "updated": ""
-   },
-   {
     "title": "Sr Manager – Procurement Platform Excellence",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Sr-Manager--Procurement-Platform-Excellence_JR109140",
@@ -1586,12 +1604,6 @@
     "title": "Design Methodology – Principal DRAM Power Integrity Engineer",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Design-Methodology---Principal-DRAM-Power-Integrity-Engineer_JR97282",
-    "updated": ""
-   },
-   {
-    "title": "Staff Physical Design Engineer DPG LPDDR",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Physical-Design-Engineer-DPG-LPDDR_JR108601",
     "updated": ""
    },
    {
@@ -1667,18 +1679,6 @@
     "updated": ""
    },
    {
-    "title": "STAFF ENG HBM LAYOUT",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/STAFF-ENG-HBM-LAYOUT_JR105852",
-    "updated": ""
-   },
-   {
-    "title": "Senior Engineer – Technology – AMAIS",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Engineer--Technology---AMAIS_JR105671",
-    "updated": ""
-   },
-   {
     "title": "Postdoc – Advanced Modeling and AI Solutions",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Postdoc---Advanced-Modeling-and-AI-Solutions_JR101206",
@@ -1700,12 +1700,6 @@
     "title": "Senior Staff Product Development",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Staff-Product-Development_JR104825",
-    "updated": ""
-   },
-   {
-    "title": "Manager – ASIC DV",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Manager--ASIC-DV_JR103523-1",
     "updated": ""
    },
    {
@@ -2079,6 +2073,48 @@
   ],
   "invesco": [
    {
+    "title": "Principal – Data Management",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Principal--Data-Management_R-14598-1",
+    "updated": ""
+   },
+   {
+    "title": "Senior Analyst – FP A",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Analyst--FP-A_R-14859",
+    "updated": ""
+   },
+   {
+    "title": "Sr Eng II – Infra Run – Stability",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Sr-Eng-II--Infra-Run---Stability_R-15202",
+    "updated": ""
+   },
+   {
+    "title": "Head of Strategy",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Head-of-Strategy_R-13750",
+    "updated": ""
+   },
+   {
+    "title": "Sr Analyst I Cyber Defense",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Sr-Analyst-I-Cyber-Defense_R-15871-1",
+    "updated": ""
+   },
+   {
+    "title": "Senior Compliance Analyst",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Compliance-Analyst_R-15987",
+    "updated": ""
+   },
+   {
+    "title": "Senior Analyst – FP A",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Analyst--FP-A_R-16127",
+    "updated": ""
+   },
+   {
     "title": "Principal Engineer I – BI – Analytics",
     "location": "Hyderabad Telangana",
     "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Principal-Engineer-I--BI---Analytics_R-13952",
@@ -2109,12 +2145,6 @@
     "updated": ""
    },
    {
-    "title": "Specialist – RTR",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Specialist--RTR_R-15890",
-    "updated": ""
-   },
-   {
     "title": "Senior Process Associate – PTP",
     "location": "Hyderabad Telangana",
     "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Process-Associate--PTP_R-15010",
@@ -2130,12 +2160,6 @@
     "title": "Senior Analyst – ServiceNow IRM",
     "location": "Hyderabad Telangana",
     "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Analyst--ServiceNow-IRM_R-15836",
-    "updated": ""
-   },
-   {
-    "title": "Senior Analyst – FP A",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Analyst--FP-A_R-14859",
     "updated": ""
    },
    {
@@ -2169,12 +2193,6 @@
     "updated": ""
    },
    {
-    "title": "Senior Analyst – Enterprise Incident Management",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Analyst--Enterprise-Incident-Management_R-15833",
-    "updated": ""
-   },
-   {
     "title": "Lead Analyst – Client Reporting",
     "location": "Hyderabad Telangana",
     "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Lead-Analyst--Client-Reporting_R-16021",
@@ -2184,6 +2202,12 @@
     "title": "Data Steward II – Distribution Data Office",
     "location": "Hyderabad Telangana",
     "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Data-Steward-II--Distribution-Data-Office_R-15585",
+    "updated": ""
+   },
+   {
+    "title": "Senior Analyst – Enterprise Incident Management",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Analyst--Enterprise-Incident-Management_R-15833",
     "updated": ""
    },
    {
@@ -2259,12 +2283,6 @@
     "updated": ""
    },
    {
-    "title": "Adv Eng II",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Adv-Eng-II_R-14860",
-    "updated": ""
-   },
-   {
     "title": "Prin Eng I – Invest Tech",
     "location": "Hyderabad Telangana",
     "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Prin-Eng-I--Invest-Tech_R-13551",
@@ -2286,12 +2304,6 @@
     "title": "Associate Director – RTR",
     "location": "Hyderabad Telangana",
     "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Associate-Director--RTR_R-13568",
-    "updated": ""
-   },
-   {
-    "title": "Manager Recon GRS",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Manager-Recon-GRS_R-14939",
     "updated": ""
    },
    {
@@ -2599,39 +2611,15 @@
   ],
   "msd": [
    {
-    "title": "Senior Specialist – Inference Engineering",
-    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist--Inference-Engineering_R427214-1",
-    "updated": ""
-   },
-   {
-    "title": "Senior Specialist – Technical Data Product Owner",
-    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist--Technical-Data-Product-Owner_R428844-1",
-    "updated": ""
-   },
-   {
-    "title": "Specialist – Inference Engineering",
-    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist--Inference-Engineering_R427211-1",
-    "updated": ""
-   },
-   {
-    "title": "Manager – Software Engineering",
-    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Manager--Software-Engineering_R427208-1",
-    "updated": ""
-   },
-   {
     "title": "Specialist – Software Engineering",
     "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
     "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist--Software-Engineering_R423528-1",
     "updated": ""
    },
    {
-    "title": "Senior Specialist – Process Data Engineering",
+    "title": "Senior Specialist – Next flow and Agentic AI Engineer",
     "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist--Process-Data-Engineering_R416416-1",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist--Next-flow-and-Agentic-AI-Engineer-_R430000-1",
     "updated": ""
    },
    {
@@ -2647,15 +2635,63 @@
     "updated": ""
    },
    {
-    "title": "Lead Analytics Engineer",
+    "title": "Specialist – FullStack Engineering",
     "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Lead-Analytics-Engineer_R428868-1",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist---FullStack-Engineering_R420360-1",
     "updated": ""
    },
    {
-    "title": "Sr Spclst – Infrastructure Engineering",
+    "title": "Associate Director – Infrastructure Engineering",
     "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Sr-Spclst---Infrastructure-Engineering_R429178-1",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Associate-Director--Infrastructure-Engineering_R429723-1",
+    "updated": ""
+   },
+   {
+    "title": "Specialist – Business Analyst",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist--Business-Analyst_R429002-1",
+    "updated": ""
+   },
+   {
+    "title": "Specialist – Infrastructure Engineering",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist--Infrastructure-Engineering_R428968-1",
+    "updated": ""
+   },
+   {
+    "title": "Specialist – Infrastructure Engineering",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist--Infrastructure-Engineering_R428979-2",
+    "updated": ""
+   },
+   {
+    "title": "Specialist – Infrastructure Engineering",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist--Infrastructure-Engineering_R428981-1",
+    "updated": ""
+   },
+   {
+    "title": "Senior Specialist – Data Science",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist--Data-Science_R427233-1",
+    "updated": ""
+   },
+   {
+    "title": "Specialist – Data Science",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist--Data-Science_R427215-1",
+    "updated": ""
+   },
+   {
+    "title": "Senior Specialist Cloud and Information Architect",
+    "location": "IND, Telangana, Hyderabad",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad/Senior-Specialist-Cloud-and-Information-Architect_R428481-1",
+    "updated": ""
+   },
+   {
+    "title": "Specialist – Brand Strategy Analytics – BSA",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist---Brand-Strategy-Analytics--BSA-_R429643-1",
     "updated": ""
    },
    {
@@ -2671,33 +2707,99 @@
     "updated": ""
    },
    {
-    "title": "Spclst – Infrastructure Engineering",
+    "title": "Associate Director – MAI Contracting – Operations",
     "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Spclst---Infrastructure-Engineering_R423188-1",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Associate-Director--MAI-Contracting---Operations_R406600",
     "updated": ""
    },
    {
-    "title": "ServiceNow Senior Developer – Manager",
+    "title": "Director – Data Products",
     "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/ServiceNow-Senior-Developer--Manager_R429030-1",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Director---Data-Products_R406592",
     "updated": ""
    },
    {
-    "title": "Spclst – Cloud Engineering",
+    "title": "Director – Market Access – Insights",
     "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Spclst---Cloud-Engineering_R428551-1",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Director--Market-Access---Insights_R406587",
     "updated": ""
    },
    {
-    "title": "Spclst – Infrastructure Engineering",
+    "title": "Senior Specialist – Software Engineering",
     "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Spclst---Infrastructure-Engineering_R428521-1",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist---Software-Engineering_R428639-1",
     "updated": ""
    },
    {
-    "title": "Spclst – Software Engineering",
+    "title": "Specialist – Software Engineering",
     "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Spclst---Software-Engineering_R428542-1",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist---Software-Engineering_R428460-1",
+    "updated": ""
+   },
+   {
+    "title": "Senior Specialist – Data Science – AI Engineer – Agentic Products",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist--Data-Science---AI-Engineer--Agentic-Products_R428032",
+    "updated": ""
+   },
+   {
+    "title": "Senior Specialist – Software Engineering",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist---Software-Engineering_R428079-1",
+    "updated": ""
+   },
+   {
+    "title": "Specialist – Software Engineering",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist---Software-Engineering_R428665-1",
+    "updated": ""
+   },
+   {
+    "title": "Junior Analytics Engineer",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Junior-Analytics-Engineer_R429405-1",
+    "updated": ""
+   },
+   {
+    "title": "Specialist – Analytics Engineer",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist--Analytics-Engineer_R429376",
+    "updated": ""
+   },
+   {
+    "title": "Senior Specialist – Inference Engineering",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist--Inference-Engineering_R427214-1",
+    "updated": ""
+   },
+   {
+    "title": "Specialist – Inference Engineering",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist--Inference-Engineering_R427211-1",
+    "updated": ""
+   },
+   {
+    "title": "Manager – Software Engineering",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Manager--Software-Engineering_R427208-1",
+    "updated": ""
+   },
+   {
+    "title": "Senior Specialist – Process Data Engineering",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist--Process-Data-Engineering_R416416-1",
+    "updated": ""
+   },
+   {
+    "title": "Senior Specialist – Technical Data Product Owner",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist--Technical-Data-Product-Owner_R428844-1",
+    "updated": ""
+   },
+   {
+    "title": "Lead Analytics Engineer",
+    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
+    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Lead-Analytics-Engineer_R428868-1",
     "updated": ""
    },
    {
@@ -2710,12 +2812,6 @@
     "title": "Specialist – Private Cloud platform – Virtualization",
     "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
     "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist--Private-Cloud-platform--Virtualization-_R385537-1",
-    "updated": ""
-   },
-   {
-    "title": "Director – SAP SCM EWM Lead",
-    "location": "IND, Telangana, Hyderabad",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad/Director--SAP-SCM-EWM-Lead_R428927",
     "updated": ""
    },
    {
@@ -2737,45 +2833,15 @@
     "updated": ""
    },
    {
-    "title": "Specialist – Software Engineering – FinOps",
-    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist--Software-Engineering--FinOps-_R429122-1",
-    "updated": ""
-   },
-   {
     "title": "Senior Specialist – Software Engineering",
     "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
     "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist--Software-Engineering_R427207-1",
     "updated": ""
    },
    {
-    "title": "Specialist Software Engineering – Full Stack",
-    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist-Software-Engineering--Full-Stack_R427206-1",
-    "updated": ""
-   },
-   {
     "title": "Senior Specialist – Market Research",
     "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
     "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist--Market-Research_R429714-1",
-    "updated": ""
-   },
-   {
-    "title": "Specialist – Brand Strategy Analytics – BSA",
-    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist---Brand-Strategy-Analytics--BSA-_R429643-1",
-    "updated": ""
-   },
-   {
-    "title": "Junior Analytics Engineer",
-    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Junior-Analytics-Engineer_R429405-1",
-    "updated": ""
-   },
-   {
-    "title": "Specialist – Analytics Engineer",
-    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist--Analytics-Engineer_R429376",
     "updated": ""
    },
    {
@@ -2791,21 +2857,9 @@
     "updated": ""
    },
    {
-    "title": "Associate Director – RPA SWE AI Lead",
-    "location": "IND, Telangana, Hyderabad",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad/Associate-Director--RPA-SWE-AI-Lead_R427232",
-    "updated": ""
-   },
-   {
     "title": "Senior Specialist – Software Engineering – MuleSoft Integration",
     "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
     "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Senior-Specialist--Software-Engineering--MuleSoft-Integration-_R419514",
-    "updated": ""
-   },
-   {
-    "title": "Specialist – SQL Server Database Administrator – DBA – and Automation Engineer",
-    "location": "IND, Telangana, Hyderabad Hitec City Raidurg",
-    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Specialist--SQL-Server-Database-Administrator--DBA--and-Automation-Engineer_R422032-1",
     "updated": ""
    },
    {
@@ -2816,6 +2870,24 @@
    }
   ],
   "vanguard": [
+   {
+    "title": "Application Engineer – I",
+    "location": "Hyderabad India",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---I_177953",
+    "updated": ""
+   },
+   {
+    "title": "Cyber Threat Management Analyst – Specialist – Secure AI Enablement ESF",
+    "location": "Hyderabad India",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Cyber-Threat-Management-Analyst--Specialist--Secure-AI-Enablement-ESF_182500",
+    "updated": ""
+   },
+   {
+    "title": "Data Engineer – Specialist",
+    "location": "Hyderabad India",
+    "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Data-Engineer--Specialist_182576",
+    "updated": ""
+   },
    {
     "title": "Senior Manager – Governance – Risk – Compliance",
     "location": "Hyderabad India",
@@ -2865,12 +2937,6 @@
     "updated": ""
    },
    {
-    "title": "Application Engineering Technical Lead – II",
-    "location": "Hyderabad India",
-    "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineering-Technical-Lead---II_178345",
-    "updated": ""
-   },
-   {
     "title": "End User Support Analyst – Senior Associate service desk agent",
     "location": "Hyderabad India",
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/End-User-Support-Analyst--Senior-Associate-service-desk-agent-_183046",
@@ -2892,24 +2958,6 @@
     "title": "Application Engineer – II Web Core FAST",
     "location": "Hyderabad India",
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---II-Web-Core-FAST_182527",
-    "updated": ""
-   },
-   {
-    "title": "Application Engineering Technical Lead – II",
-    "location": "Hyderabad India",
-    "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineering-Technical-Lead---II_177960",
-    "updated": ""
-   },
-   {
-    "title": "Application Engineer – III",
-    "location": "Hyderabad India",
-    "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---III_179112",
-    "updated": ""
-   },
-   {
-    "title": "Data Engineer – Specialist",
-    "location": "Hyderabad India",
-    "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Data-Engineer--Specialist_182649",
     "updated": ""
    },
    {
@@ -3048,12 +3096,6 @@
     "title": "AI Investigations – Enforcement Analyst",
     "location": "Hyderabad India",
     "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/AI-Investigations---Enforcement-Analyst_182433",
-    "updated": ""
-   },
-   {
-    "title": "Application Engineer – II",
-    "location": "Hyderabad India",
-    "url": "https://vanguard.wd5.myworkdayjobs.com/contractors_restricted/job/Hyderabad-India/Application-Engineer---II_178330-1",
     "updated": ""
    },
    {
@@ -3277,9 +3319,15 @@
   ],
   "factset": [
    {
-    "title": "Product Specialist",
-    "location": "Hyderabad IND",
-    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Product-Specialist_R33981",
+    "title": "Apprentice Research Analyst",
+    "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
+    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Apprentice-Research-Analyst_R33983",
+    "updated": ""
+   },
+   {
+    "title": "AI Foundry BU deployed Engineer",
+    "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
+    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/AI-Foundry-BU-deployed-Engineer_R33490",
     "updated": ""
    },
    {
@@ -3310,18 +3358,6 @@
     "title": "System Engineer – Windows",
     "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
     "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/System-Engineer----Windows_R33876",
-    "updated": ""
-   },
-   {
-    "title": "Product Specialist – Data Navigator",
-    "location": "Hyderabad IND",
-    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Product-Specialist---Data-Navigator_R33530",
-    "updated": ""
-   },
-   {
-    "title": "Software Engineer II – FullStack NodeJS – VueJS ReactJS – AI Platform Engineering",
-    "location": "Hyderabad IND",
-    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Software-Engineer-II--FullStack-NodeJS--VueJS-ReactJS----AI-Platform-Engineering_R33092",
     "updated": ""
    },
    {
@@ -3364,12 +3400,6 @@
     "title": "Lead Software Engineer",
     "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
     "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Lead-Software-Engineer_R33908",
-    "updated": ""
-   },
-   {
-    "title": "Software Engineer III – Python with AI ML",
-    "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
-    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Software-Engineer-III---Python-with-AI-ML_R33066",
     "updated": ""
    },
    {
@@ -3679,6 +3709,36 @@
     "updated": ""
    },
    {
+    "title": "Specialist – F A – R2R 4B",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Specialist---F-A---R2R-4B_JR10037632",
+    "updated": ""
+   },
+   {
+    "title": "Sr Data Engineer 4B",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Data-Engineer-4B_JR10039633",
+    "updated": ""
+   },
+   {
+    "title": "Lead Data Engineer 4C",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Lead-Data-Engineer-4C_JR10039632",
+    "updated": ""
+   },
+   {
+    "title": "Data Engineer 4A",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Data-Engineer-4A_JR10039631",
+    "updated": ""
+   },
+   {
+    "title": "Specialist – F A – AP 4B",
+    "location": "1401 G India 14 45 Uppal STPI Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Specialist---F-A---AP-4B_JR10039627",
+    "updated": ""
+   },
+   {
     "title": "Sr Associate – F A – AP 5B",
     "location": "1401 G India 14 45 Uppal STPI Hyderabad",
     "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Sr-Associate---F-A---AP-5B_JR10025030",
@@ -3929,33 +3989,75 @@
   ],
   "sanofi": [
    {
-    "title": "Digital Product Management Server – OS",
-    "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Digital-Product-Management-Server---OS_R2839316",
-    "updated": ""
-   },
-   {
-    "title": "Analyst – Business Analytics",
-    "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Analyst---Business-Analytics_R2879839",
-    "updated": ""
-   },
-   {
-    "title": "Integration Platform Engineer",
-    "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Integration-Platform-Engineer_R2872422",
-    "updated": ""
-   },
-   {
-    "title": "Associate Project Manager – Medical Operation Excellence",
-    "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Associate-Project-Manager---Medical-Operation-Excellence_R2878685-1",
-    "updated": ""
-   },
-   {
     "title": "Principal Stats Programmer – VAX",
     "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Principal-Stats-Programmer--VAX-_R2854191",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Principal-Stats-Programmer--VAX-_R2854194",
+    "updated": ""
+   },
+   {
+    "title": "Senior ServiceNow Developer",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Senior-ServiceNow-Developer_R2872574",
+    "updated": ""
+   },
+   {
+    "title": "Talent Acquisition Partner – Talent Services",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Talent-Acquisition-Partner---Talent-Services_R2880739",
+    "updated": ""
+   },
+   {
+    "title": "RWE Analytics Project Lead",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/RWE-Analytics-Project-Lead_R2880204-1",
+    "updated": ""
+   },
+   {
+    "title": "RWE Data Analyst",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/RWE-Data-Analyst_R2880196",
+    "updated": ""
+   },
+   {
+    "title": "iCare Connect Engineer",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/iCare-Connect-Engineer_R2865965",
+    "updated": ""
+   },
+   {
+    "title": "Senior Analyst – Business Analytics",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Senior-Analyst---Business-Analytics_R2880025",
+    "updated": ""
+   },
+   {
+    "title": "Clinical Trial Support Manager Team Lead",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Clinical-Trial-Support-Manager-Team-Lead_R2881363-1",
+    "updated": ""
+   },
+   {
+    "title": "Network Engineer",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Network-Engineer_R2872196",
+    "updated": ""
+   },
+   {
+    "title": "Network Security Engineer",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Network-Security-Engineer_R2872201",
+    "updated": ""
+   },
+   {
+    "title": "Senior Network Engineer",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Senior-Network-Engineer_R2872200",
+    "updated": ""
+   },
+   {
+    "title": "Network Platform Automation and Performance Engineer",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Network-Platform-Automation-and-Performance-Engineer_R2872202",
     "updated": ""
    }
   ],
@@ -4233,6 +4335,24 @@
   ],
   "salesforce": [
    {
+    "title": "Systems Engineering Associate",
+    "location": "India, Hyderabad",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Systems-Engineering-Associate_JR368441",
+    "updated": ""
+   },
+   {
+    "title": "Salesforce Project Manager",
+    "location": "India, Hyderabad",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Salesforce-Project-Manager_JR354366",
+    "updated": ""
+   },
+   {
+    "title": "Director – Delivery Management",
+    "location": "India, Hyderabad",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Director--Delivery-Management_JR340412",
+    "updated": ""
+   },
+   {
     "title": "Manager – Technical Consulting – Salesforce Lifesciences exp mandatory",
     "location": "India, Hyderabad",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Manager--Technical-Consulting--Salesforce-Lifesciences-exp-mandatory-_JR361157",
@@ -4248,12 +4368,6 @@
     "title": "Salesforce Success Architect – Agentforce",
     "location": "India, Hyderabad",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Salesforce-Success-Architect--Agentforce-_JR330045-1",
-    "updated": ""
-   },
-   {
-    "title": "Salesforce Technical Architect",
-    "location": "India, Hyderabad",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Salesforce-Technical-Architect_JR326554-1",
     "updated": ""
    }
   ],
@@ -4338,15 +4452,7 @@
     "updated": "2026-10-28"
    }
   ],
-  "thoughtworks": [
-   {
-    "title": " Senior Industry Expert (R14990)",
-    "location": "Bangalore - Koramangala / Hyderabad / Gurgaon - Ascendas / Chennai / Pune / Coimbatore",
-    "url": "https://jobs.ashbyhq.com/thoughtworks/62de561f-b140-49df-97ff-33c488077598",
-    "team": "Global Operations",
-    "updated": "2026-12-03"
-   }
-  ],
+  "thoughtworks": [],
   "coupa": [],
   "egen": [
    {
@@ -4702,11 +4808,8 @@
  ],
  "failed": {
   "accenture": "HTTP Error 429: Too Many Requests",
-  "micron": "HTTP Error 429: Too Many Requests",
   "roche": "HTTP Error 429: Too Many Requests",
-  "invesco": "HTTP Error 429: Too Many Requests",
   "lloyds": "HTTP Error 429: Too Many Requests",
-  "msd": "HTTP Error 429: Too Many Requests",
   "pwc": "HTTP Error 429: Too Many Requests",
   "jnj": "HTTP Error 429: Too Many Requests",
   "bofa": "HTTP Error 429: Too Many Requests",
@@ -4714,7 +4817,6 @@
   "gsk": "HTTP Error 429: Too Many Requests",
   "rtx": "HTTP Error 429: Too Many Requests",
   "statestreet": "HTTP Error 429: Too Many Requests",
-  "sanofi": "HTTP Error 429: Too Many Requests",
   "evernorth": "HTTP Error 429: Too Many Requests",
   "novartis": "HTTP Error 429: Too Many Requests",
   "medtronic": "HTTP Error 429: Too Many Requests",
