@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10",
+ "fetched_at": "2026-12-11",
  "companies": {
   "highradius": [
    {
@@ -259,6 +259,18 @@
   ],
   "newrelic": [
    {
+    "title": "Director, Software Engineering",
+    "location": "Hyderabad, India",
+    "url": "https://job-boards.greenhouse.io/newrelic/jobs/5465979008",
+    "updated": "2026-12-11"
+   },
+   {
+    "title": "Lead Information Security Compliance Manager",
+    "location": "Hyderabad, India",
+    "url": "https://job-boards.greenhouse.io/newrelic/jobs/5407547008",
+    "updated": "2026-12-10"
+   },
+   {
     "title": "R0000860 - Professional Services Consultant",
     "location": "Bangalore, India; Delhi, India; Hyderabad, India; Mumbai, India; Pune, India",
     "url": "https://job-boards.greenhouse.io/newrelic/jobs/5463259008",
@@ -517,12 +529,6 @@
   ],
   "tide": [
    {
-    "title": " AML & Prohibited Activities (Investigations) Analyst (6 months contract)",
-    "location": "India, Hyderabad",
-    "url": "https://job-boards.greenhouse.io/tide/jobs/6040880003",
-    "updated": "2026-11-23"
-   },
-   {
     "title": "Business Development Executive (Sales Assistant)",
     "location": "India, Hyderabad",
     "url": "https://job-boards.greenhouse.io/tide/jobs/8231411003",
@@ -575,6 +581,12 @@
     "location": "India, Hyderabad",
     "url": "https://job-boards.greenhouse.io/tide/jobs/7719644003",
     "updated": "2026-11-23"
+   },
+   {
+    "title": "Salesforce Admin",
+    "location": "India, Hyderabad",
+    "url": "https://job-boards.greenhouse.io/tide/jobs/7712994003",
+    "updated": "2026-12-10"
    },
    {
     "title": "Senior Product Manager, Ongoing Monitoring",
@@ -3295,12 +3307,6 @@
   ],
   "factset": [
    {
-    "title": "System Engineer – Windows",
-    "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
-    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/System-Engineer----Windows_R33876",
-    "updated": ""
-   },
-   {
     "title": "Associate Product Manager – AI Foundry Data Mesh – Partner Integrations",
     "location": "Hyderabad IND",
     "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Associate-Product-Manager---AI-Foundry-Data-Mesh---Partner-Integrations_R34067",
@@ -3319,33 +3325,9 @@
     "updated": ""
    },
    {
-    "title": "Product Specialist – Data Navigator",
-    "location": "Hyderabad IND",
-    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Product-Specialist---Data-Navigator_R33530",
-    "updated": ""
-   },
-   {
     "title": "Principal Software Architect",
     "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
     "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Principal-Software-Architect_R31560",
-    "updated": ""
-   },
-   {
-    "title": "Associate Product Specialist",
-    "location": "Hyderabad IND",
-    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Associate-Product-Specialist_R33959",
-    "updated": ""
-   },
-   {
-    "title": "Director – Senior Principal Product Manager – Data Quality",
-    "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
-    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Director---Senior-Principal-Product-Manager---Data-Quality_R33573",
-    "updated": ""
-   },
-   {
-    "title": "Director – Senior Principal Product Manager – Domain – Knowledge Platform",
-    "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
-    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Director---Senior-Principal-Product-Manager---Domain---Knowledge-Platform_R33604",
     "updated": ""
    },
    {
@@ -3436,12 +3418,6 @@
     "title": "Lead Software Engineer – Java Fullstack",
     "location": "Hyderabad IND",
     "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Lead-Software-Engineer--Java-Fullstack_R32088",
-    "updated": ""
-   },
-   {
-    "title": "Senior Software Engineer – Python Fullstack Engineer",
-    "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
-    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Senior-Software-Engineer---Python-Fullstack-Engineer_R32323",
     "updated": ""
    }
   ],
@@ -3631,6 +3607,36 @@
   ],
   "genpact": [
    {
+    "title": "Tech Associate – Service Desk 5A",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Tech-Associate--Service-Desk-5A_JR10038440",
+    "updated": ""
+   },
+   {
+    "title": "Tech Associate – Service Desk 5A",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Tech-Associate--Service-Desk-5A_JR10038441-1",
+    "updated": ""
+   },
+   {
+    "title": "Engineer – Application Development 4A",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Engineer--Application-Development-4A_JR10038169-1",
+    "updated": ""
+   },
+   {
+    "title": "Engineer – Application Development 4A",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Engineer--Application-Development-4A_JR10038101",
+    "updated": ""
+   },
+   {
+    "title": "Tech Associate – Service Desk 5A",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Tech-Associate--Service-Desk-5A_JR10040471-2",
+    "updated": ""
+   },
+   {
     "title": "Developer – Automation P 4A",
     "location": "1401 G India 14 45 Uppal STPI Hyderabad",
     "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Developer---Automation-P-4A_JR10028286-2",
@@ -3739,69 +3745,105 @@
     "updated": ""
    },
    {
-    "title": "Sr Data Engineer 4B",
+    "title": "Associate – F A – I2C 5A",
     "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Data-Engineer-4B_JR10038032",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Associate---F-A---I2C-5A_JR10040607",
     "updated": ""
    },
    {
-    "title": "Sr Associate – T S – Moderation Services 5B",
+    "title": "Tech Associate – Service Desk 5A",
     "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Associate---T-S---Moderation-Services-5B_JR10040416",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Tech-Associate--Service-Desk-5A_JR10038440-2",
     "updated": ""
    },
    {
-    "title": "Sr Associate – F A – R2R 5B",
+    "title": "Service Delivery Leader – F A – R2R – External Reporting 3",
     "location": "1401 G India 14 45 Uppal STPI Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Sr-Associate---F-A---R2R-5B_JR10040154-1",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Service-Delivery-Leader---F-A---R2R---External-Reporting-3_JR10036557",
     "updated": ""
    },
    {
-    "title": "XMLNAME – C – Senior Manager – Analyst Relations Level 2",
-    "location": "1401 G India 14 45 Uppal LR STPI Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/XMLNAME--C--Senior-Manager---Analyst-Relations-Level-2_JR10040371",
+    "title": "Enterprise Sr Project Manager 4D",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Enterprise-Sr-Project-Manager-4D_JR10038759",
+    "updated": ""
+   },
+   {
+    "title": "Tech Associate – Service Desk 5A",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Tech-Associate--Service-Desk-5A_JR10038441",
+    "updated": ""
+   },
+   {
+    "title": "Sr System Administrator N 4B",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-System-Administrator-N-4B_JR10022431",
+    "updated": ""
+   },
+   {
+    "title": "Sr Engineer – Infrastructure Services N 4B",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Engineer---Infrastructure-Services-N-4B_JR10034409",
+    "updated": ""
+   },
+   {
+    "title": "Architect – Enterprise Application – SAP N 4D",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Architect---Enterprise-Application---SAP-N-4D_JR10033686",
+    "updated": ""
+   },
+   {
+    "title": "Sr Architect – Enterprise Application – SAP N 3",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Architect---Enterprise-Application---SAP-N-3_JR10028862",
+    "updated": ""
+   },
+   {
+    "title": "Sr Developer – Automation N 4B",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Developer---Automation-N-4B_JR10033593",
+    "updated": ""
+   },
+   {
+    "title": "Associate – F A – AP 5A",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Associate---F-A---AP-5A_JR10040499",
     "updated": ""
    },
    {
     "title": "Sr Data Engineer 4B",
     "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Data-Engineer-4B_JR10040363",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Data-Engineer-4B_JR10040498",
+    "updated": ""
+   },
+   {
+    "title": "Sr Developer – Test Automation S 4B",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Developer---Test-Automation-S-4B_JR10030992",
     "updated": ""
    },
    {
     "title": "Sr Data Engineer 4B",
     "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Data-Engineer-4B_JR10040360",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Data-Engineer-4B_JR10040496",
     "updated": ""
    },
    {
-    "title": "Tech Lead – DevOps 4C",
+    "title": "Tech Associate – Service Desk 5A",
     "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Tech-Lead--DevOps-4C_JR10040340",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Tech-Associate--Service-Desk-5A_JR10040471-1",
     "updated": ""
    },
    {
-    "title": "Lead Engineer – Testing – QA 4C",
+    "title": "Engineer – Automation 4A",
     "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Lead-Engineer--Testing---QA-4C_JR10040317",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Engineer--Automation-4A_JR10038458",
     "updated": ""
    },
    {
-    "title": "Sr Developer – Salesforce 4B",
+    "title": "Data Engineer 4A",
     "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Developer--Salesforce-4B_JR10039664",
-    "updated": ""
-   },
-   {
-    "title": "Sr Developer – ServiceNow 4B",
-    "location": "1401 G India 14 45 Uppal LR STPI Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Sr-Developer--ServiceNow-4B_JR10040289-1",
-    "updated": ""
-   },
-   {
-    "title": "Sr Consultant – ServiceNow 4B",
-    "location": "1401 G India 14 45 Uppal LR STPI Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Sr-Consultant--ServiceNow-4B_JR10040303-1",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Data-Engineer-4A_JR10040462",
     "updated": ""
    }
   ],
@@ -3995,75 +4037,93 @@
   ],
   "sanofi": [
    {
-    "title": "Principal Stats Programmer – VAX",
+    "title": "Senior Analyst – Data and Process Management",
     "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Principal-Stats-Programmer--VAX-_R2854194",
-    "updated": ""
-   },
-   {
-    "title": "Senior ServiceNow Developer",
-    "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Senior-ServiceNow-Developer_R2872574",
-    "updated": ""
-   },
-   {
-    "title": "Talent Acquisition Partner – Talent Services",
-    "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Talent-Acquisition-Partner---Talent-Services_R2880739",
-    "updated": ""
-   },
-   {
-    "title": "RWE Analytics Project Lead",
-    "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/RWE-Analytics-Project-Lead_R2880204-1",
-    "updated": ""
-   },
-   {
-    "title": "RWE Data Analyst",
-    "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/RWE-Data-Analyst_R2880196",
-    "updated": ""
-   },
-   {
-    "title": "iCare Connect Engineer",
-    "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/iCare-Connect-Engineer_R2865965",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Senior-Analyst--Data-and-Process-Management_R2869335",
     "updated": ""
    },
    {
     "title": "Senior Analyst – Business Analytics",
     "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Senior-Analyst---Business-Analytics_R2880025",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Senior-Analyst---Business-Analytics_R2862686",
     "updated": ""
    },
    {
-    "title": "Clinical Trial Support Manager Team Lead",
+    "title": "Team Lead – Scientific Writing",
     "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Clinical-Trial-Support-Manager-Team-Lead_R2881363-1",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Team-Lead---Scientific-Writing_R2881538",
     "updated": ""
    },
    {
-    "title": "Network Engineer",
+    "title": "Integration Platform Engineer",
     "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Network-Engineer_R2872196",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Integration-Platform-Engineer_R2872429",
     "updated": ""
    },
    {
-    "title": "Network Security Engineer",
+    "title": "Risk Assurance Senior Analyst",
     "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Network-Security-Engineer_R2872201",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Risk-Assurance-Senior-Analyst_R2872192-1",
     "updated": ""
    },
    {
-    "title": "Senior Network Engineer",
+    "title": "Events – Engagements Specialist",
     "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Senior-Network-Engineer_R2872200",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Events---Engagements-Specialist_R2877417-1",
     "updated": ""
    },
    {
-    "title": "Network Platform Automation and Performance Engineer",
+    "title": "Junior Drawer – CAD services",
     "location": "Hyderabad",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Network-Platform-Automation-and-Performance-Engineer_R2872202",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Junior-Drawer---CAD-services_R2879159",
+    "updated": ""
+   },
+   {
+    "title": "Specialist – Campaign Operations",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Specialist---Campaign-Operations_R2881177",
+    "updated": ""
+   },
+   {
+    "title": "Senior Specialist – Campaign Operations",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Senior-Specialist---Campaign-Operations_R2881174",
+    "updated": ""
+   },
+   {
+    "title": "Copy Editor – E4A Scientific writing",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Copy-Editor---E4A-Scientific-writing_R2881373-1",
+    "updated": ""
+   },
+   {
+    "title": "Senior Analyst – Customer Facing Effectiveness",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Senior-Analyst---Customer-Facing-Effectiveness_R2881284",
+    "updated": ""
+   },
+   {
+    "title": "Senior Analyst – Reporting Solutions",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Senior-Analyst--Reporting-Solutions_R2875161-1",
+    "updated": ""
+   },
+   {
+    "title": "Expert – Campaign Operations",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Expert---Campaign-Operations_R2881169",
+    "updated": ""
+   },
+   {
+    "title": "Analyst – Python Developer",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Analyst---Python-Developer_R2881404",
+    "updated": ""
+   },
+   {
+    "title": "Team Lead – Business Analytics",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Hyderabad/Team-Lead---Business-Analytics_R2875113",
     "updated": ""
    }
   ],
@@ -4335,21 +4395,21 @@
   ],
   "salesforce": [
    {
-    "title": "Order Management Specialist – PST timezone",
+    "title": "Director – Technical Consulting – Salesforce Principal Architect – Consumer Goods Domain",
     "location": "India, Hyderabad",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Order-Management-Specialist----PST-timezone-_JR371422",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Director--Technical-Consulting---Salesforce-Principal-Architect--Consumer-Goods-Domain-_JR371761",
+    "updated": ""
+   },
+   {
+    "title": "Senior Manager – Technical Consulting – Consumer goods",
+    "location": "India, Hyderabad",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Manager--Technical-Consulting---Consumer-goods_JR371760",
     "updated": ""
    },
    {
     "title": "Senior Accountant",
     "location": "India, Hyderabad",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Accountant_JR370608-1",
-    "updated": ""
-   },
-   {
-    "title": "Software Engineering MTS",
-    "location": "India, Hyderabad",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1",
     "updated": ""
    },
    {
@@ -4497,6 +4557,13 @@
     "url": "https://jobs.lever.co/egen/e588df07-2d96-41ac-889d-412e236fe8ef",
     "team": "Data",
     "updated": "2026-10-19"
+   },
+   {
+    "title": "Senior Android Engineer - Kotlin",
+    "location": "Hyderabad",
+    "url": "https://jobs.lever.co/egen/99a7df69-0741-44ce-87db-9eed1f45f6f8",
+    "team": "Apps",
+    "updated": "2026-12-11"
    }
   ],
   "zoetis": [
@@ -4718,13 +4785,6 @@
     "updated": "2026-10-28"
    },
    {
-    "title": "Sr. Executive - Real Estate and Workplace",
-    "location": "Hyderabad",
-    "url": "https://jobs.lever.co/zeta/c3a452d5-0dbe-4ac5-b598-b6828d68cf5d",
-    "team": "Real Estate & Workplace",
-    "updated": "2026-10-26"
-   },
-   {
     "title": "Technical Support Engineer I/II",
     "location": "Hyderabad",
     "url": "https://jobs.lever.co/zeta/d7608271-a46f-4783-b5a9-05737398d320",
@@ -4829,11 +4889,11 @@
   "gsk": "HTTP Error 429: Too Many Requests",
   "rtx": "HTTP Error 429: Too Many Requests",
   "statestreet": "HTTP Error 429: Too Many Requests",
-  "sanofi": "HTTP Error 429: Too Many Requests",
   "evernorth": "HTTP Error 429: Too Many Requests",
   "novartis": "HTTP Error 429: Too Many Requests",
   "medtronic": "HTTP Error 429: Too Many Requests",
   "broadridge": "HTTP Error 429: Too Many Requests",
+  "broadcom": "HTTP Error 429: Too Many Requests",
   "thomsonreuters": "HTTP Error 429: Too Many Requests",
   "cadence": "HTTP Error 429: Too Many Requests",
   "hitachi": "HTTP Error 429: Too Many Requests",
