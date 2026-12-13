@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12",
+ "fetched_at": "2026-12-13",
  "companies": {
   "highradius": [
    {
@@ -247,13 +247,13 @@
    {
     "title": "Staff Software Development Engineer - Java/Go + Distributed Systems",
     "location": "Bangalore, IND; Hyderabad, IND",
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007",
+    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242480007",
     "updated": "2026-11-30"
    },
    {
     "title": "Staff Software Development Engineer - Java/Go + Distributed Systems",
     "location": "Bangalore, IND; Hyderabad, IND",
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242480007",
+    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007",
     "updated": "2026-11-30"
    }
   ],
@@ -3803,12 +3803,6 @@
     "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
     "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Developer---Automation-N-4B_JR10033593",
     "updated": ""
-   },
-   {
-    "title": "Associate – F A – AP 5A",
-    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Associate---F-A---AP-5A_JR10040499",
-    "updated": ""
    }
   ],
   "amgen": [
@@ -4237,27 +4231,33 @@
   ],
   "broadridge": [
    {
-    "title": "Senior Implementation Consultant",
+    "title": "Technology Lead",
     "location": "Hyderabad Hi Tec City",
-    "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Hyderabad-Hi-Tec-City/Senior-Implementation-Consultant_JR1087203",
+    "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Hyderabad-Hi-Tec-City/Technology-Lead_JR1085648",
     "updated": ""
    },
    {
-    "title": "Product Lead",
+    "title": "Corporate Accounting – Controllership – Associate Process Manager",
     "location": "Hyderabad Hi Tec City",
-    "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Hyderabad-Hi-Tec-City/Product-Lead_JR1086285",
+    "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Hyderabad-Hi-Tec-City/Corporate-Accounting---Controllership---Associate-Process-Manager_JR1086635",
+    "updated": ""
+   },
+   {
+    "title": "Technology Lead AI Full Stack",
+    "location": "Hyderabad Hi Tec City",
+    "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Hyderabad-Hi-Tec-City/Technology-Lead-AI-Full-Stack_JR1087619",
+    "updated": ""
+   },
+   {
+    "title": "Senior Member Technical",
+    "location": "Hyderabad Hi Tec City",
+    "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Hyderabad-Hi-Tec-City/Senior-Member-Technical_JR1084875",
     "updated": ""
    },
    {
     "title": "Technology Lead – Network Automation",
     "location": "Hyderabad Hi Tec City",
     "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Hyderabad-Hi-Tec-City/Technology-Lead---Network-Automation_JR1087380",
-    "updated": ""
-   },
-   {
-    "title": "S2P System Configuration Administrator – Senior Member Technical",
-    "location": "Hyderabad Hi Tec City",
-    "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Hyderabad-Hi-Tec-City/S2P-System-Configuration-Administrator---Senior-Member-Technical_JR1086509",
     "updated": ""
    },
    {
@@ -4276,18 +4276,6 @@
     "title": "Cisco Unified Communications Engineer",
     "location": "Hyderabad Hi Tec City",
     "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Hyderabad-Hi-Tec-City/Cisco-Unified-Communications-Engineer_JR1086574",
-    "updated": ""
-   },
-   {
-    "title": "Senior Member Technical – BMC",
-    "location": "Hyderabad Hi Tec City",
-    "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Hyderabad-Hi-Tec-City/Senior-Member-Technical---BMC_JR1087532",
-    "updated": ""
-   },
-   {
-    "title": "Implementation Engineer",
-    "location": "Hyderabad Hi Tec City",
-    "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Hyderabad-Hi-Tec-City/Implementation-Engineer_JR1085787",
     "updated": ""
    }
   ],
@@ -4358,12 +4346,6 @@
    }
   ],
   "salesforce": [
-   {
-    "title": "Software Engineering AMTS",
-    "location": "India, Hyderabad",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580",
-    "updated": ""
-   },
    {
     "title": "Product Management Director – Employee Service",
     "location": "India, Hyderabad",
@@ -4833,7 +4815,6 @@
   "evernorth": "HTTP Error 429: Too Many Requests",
   "novartis": "HTTP Error 429: Too Many Requests",
   "medtronic": "HTTP Error 429: Too Many Requests",
-  "broadridge": "HTTP Error 429: Too Many Requests",
   "broadcom": "HTTP Error 429: Too Many Requests",
   "thomsonreuters": "HTTP Error 429: Too Many Requests",
   "cadence": "HTTP Error 429: Too Many Requests",
@@ -4845,6 +4826,7 @@
   "carrier": "HTTP Error 429: Too Many Requests",
   "zoetis": "HTTP Error 429: Too Many Requests",
   "s-p-global": "HTTP Error 429: Too Many Requests",
+  "gehc": "HTTP Error 429: Too Many Requests",
   "analogdevices": "HTTP Error 429: Too Many Requests"
  }
 }
