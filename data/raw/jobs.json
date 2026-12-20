@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19",
+ "fetched_at": "2026-12-20",
  "companies": {
   "highradius": [
    {
@@ -3736,12 +3736,6 @@
   ],
   "genpact": [
    {
-    "title": "Interns",
-    "location": "1401 G India 14 45 Uppal STPI Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Interns_JR10025120",
-    "updated": ""
-   },
-   {
     "title": "Analyst – Domain Analytics – Supply Chain – Procurement 5A",
     "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
     "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Analyst--Domain-Analytics--Supply-Chain--Procurement-5A_JR10041520-1",
@@ -4657,6 +4651,13 @@
     "updated": "2026-11-21"
    },
    {
+    "title": "Lead Python Developer ( GCP)",
+    "location": "Hyderabad",
+    "url": "https://jobs.lever.co/egen/caac82de-cfba-4018-824c-1ef13dece705",
+    "team": "Apps",
+    "updated": "2026-12-19"
+   },
+   {
     "title": "Principal AI/ML Architect",
     "location": "Hyderabad",
     "url": "https://jobs.lever.co/egen/5da9edfe-a310-4bec-adda-9f5f26591c55",
@@ -5017,11 +5018,15 @@
   "gsk": "HTTP Error 429: Too Many Requests",
   "rtx": "HTTP Error 429: Too Many Requests",
   "statestreet": "HTTP Error 429: Too Many Requests",
+  "sanofi": "HTTP Error 429: Too Many Requests",
   "evernorth": "HTTP Error 429: Too Many Requests",
   "novartis": "HTTP Error 429: Too Many Requests",
   "medtronic": "HTTP Error 429: Too Many Requests",
+  "broadridge": "HTTP Error 429: Too Many Requests",
   "broadcom": "HTTP Error 429: Too Many Requests",
+  "thomsonreuters": "HTTP Error 429: Too Many Requests",
   "cadence": "HTTP Error 429: Too Many Requests",
+  "salesforce": "<urlopen error [Errno 104] Connection reset by peer>",
   "hitachi": "HTTP Error 429: Too Many Requests",
   "elevance": "HTTP Error 429: Too Many Requests",
   "pg": "HTTP Error 429: Too Many Requests",
@@ -5030,7 +5035,6 @@
   "carrier": "HTTP Error 429: Too Many Requests",
   "zoetis": "HTTP Error 429: Too Many Requests",
   "s-p-global": "HTTP Error 429: Too Many Requests",
-  "gehc": "HTTP Error 429: Too Many Requests",
   "analogdevices": "HTTP Error 429: Too Many Requests"
  }
 }
