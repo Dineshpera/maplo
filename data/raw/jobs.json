@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20",
+ "fetched_at": "2026-12-21",
  "companies": {
   "highradius": [
    {
@@ -59,14 +59,14 @@
    {
     "title": "Forward Deployed Architect II",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7807744003",
-    "updated": "2026-11-26"
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7608479003",
+    "updated": "2026-09-24"
    },
    {
     "title": "Forward Deployed Architect II",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7608479003",
-    "updated": "2026-09-24"
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7807744003",
+    "updated": "2026-11-26"
    },
    {
     "title": "Forward Deployed Architect II",
@@ -107,13 +107,13 @@
    {
     "title": "Functional Consultant (M&A)",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7732917003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7732931003",
     "updated": "2026-11-26"
    },
    {
     "title": "Functional Consultant (M&A)",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7732931003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7732917003",
     "updated": "2026-11-26"
    },
    {
@@ -137,13 +137,13 @@
    {
     "title": "Project Manager",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8042806003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8226402003",
     "updated": "2026-12-07"
    },
    {
     "title": "Project Manager",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8226402003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8042806003",
     "updated": "2026-12-07"
    },
    {
@@ -161,13 +161,13 @@
    {
     "title": "Senior Architect",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8196368003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8196365003",
     "updated": "2026-12-15"
    },
    {
     "title": "Senior Architect",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8196365003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8196368003",
     "updated": "2026-12-15"
    },
    {
@@ -202,12 +202,6 @@
    }
   ],
   "zscaler": [
-   {
-    "title": "Engineering Manager - Control Plane + Distributed Systems",
-    "location": "Hyderabad, IND",
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242477007",
-    "updated": "2026-12-14"
-   },
    {
     "title": "Senior Product Designer, Design System",
     "location": "Bangalore, IND; Hyderabad, IND; Mohali, IND; Pune, IND",
@@ -439,25 +433,25 @@
    {
     "title": "Senior Implementation Consultant",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7821167003",
-    "updated": "2026-11-27"
-   },
-   {
-    "title": "Senior Implementation Consultant",
-    "location": "Hyderabad, Telangana, India",
     "url": "https://job-boards.greenhouse.io/zenoti/jobs/7799421003",
     "updated": "2026-11-27"
    },
    {
     "title": "Senior Implementation Consultant",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7958272003",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7795653003",
     "updated": "2026-11-27"
    },
    {
     "title": "Senior Implementation Consultant",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7795653003",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7821167003",
+    "updated": "2026-11-27"
+   },
+   {
+    "title": "Senior Implementation Consultant",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7958272003",
     "updated": "2026-11-27"
    },
    {
@@ -493,14 +487,14 @@
    {
     "title": " Senior Product Specialist (SaaS Implementation and Onboarding)",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/8041094003",
-    "updated": "2026-12-17"
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7751486003",
+    "updated": "2026-11-27"
    },
    {
     "title": " Senior Product Specialist (SaaS Implementation and Onboarding)",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7751486003",
-    "updated": "2026-11-27"
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/8041094003",
+    "updated": "2026-12-17"
    },
    {
     "title": "Senior Software Engineer - .NET + AI",
@@ -662,6 +656,42 @@
   "accenture": [],
   "micron": [
    {
+    "title": "ATSM NETWORK SUPPLY MGR",
+    "location": "Hyderabad, Phoenix Aquila India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/ATSM-NETWORK-SUPPLY-MGR_JR120781",
+    "updated": ""
+   },
+   {
+    "title": "Senior Engineer – TD ESD Design",
+    "location": "Hyderabad, Phoenix Aquila India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Engineer--TD-ESD-Design_JR120873",
+    "updated": ""
+   },
+   {
+    "title": "Workforce Development Specialist – TPG Onboarding",
+    "location": "Hyderabad, Phoenix Aquila India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Workforce-Development-Specialist--TPG-Onboarding_JR108668",
+    "updated": ""
+   },
+   {
+    "title": "Design Methodology – Principal DRAM Power Integrity Engineer",
+    "location": "Hyderabad, Phoenix Aquila India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Design-Methodology---Principal-DRAM-Power-Integrity-Engineer_JR97282",
+    "updated": ""
+   },
+   {
+    "title": "Engineer – IT EIS Observability",
+    "location": "Hyderabad, Phoenix Aquila India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Engineer--IT-EIS-Observability_JR120672",
+    "updated": ""
+   },
+   {
+    "title": "SRINFOSEC ENGINEER – IT CSOC – EIS",
+    "location": "Hyderabad, Skyview India",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Skyview-India/SRINFOSEC-ENGINEER---IT-CSOC--EIS_JR120075",
+    "updated": ""
+   },
+   {
     "title": "Staff – Principal Engineer – Agentic Solutions",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff---Principal-Engineer--Agentic-Solutions_JR120481",
@@ -707,12 +737,6 @@
     "title": "SR Engineer – IT EIS Database – MSSQL",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/SR-Engineer--IT-EIS-Database---MSSQL_JR117572",
-    "updated": ""
-   },
-   {
-    "title": "Senior Engineer – Memory design",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Engineer---Memory-design_JR109676",
     "updated": ""
    },
    {
@@ -1538,12 +1562,6 @@
     "updated": ""
    },
    {
-    "title": "Sr Data Management Specialist",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Sr-Data-Management-Specialist_JR102940",
-    "updated": ""
-   },
-   {
     "title": "Senior – Staff – Principal – Silicon Design Validation Engineer",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior--Staff--Principal---Silicon-Design-Validation-Engineer_JR85529",
@@ -1559,12 +1577,6 @@
     "title": "Principal Layout Designer",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Principal-Layout-Designer_JR112356",
-    "updated": ""
-   },
-   {
-    "title": "STAFF PROGRAM MANAGER",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/STAFF-PROGRAM-MANAGER_JR106348",
     "updated": ""
    },
    {
@@ -1622,21 +1634,9 @@
     "updated": ""
    },
    {
-    "title": "Senior Memory Design Engineer",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Memory-Design-Engineer_JR109662",
-    "updated": ""
-   },
-   {
     "title": "Staff Engineer – Analog Design",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Engineer---Analog-Design_JR111347",
-    "updated": ""
-   },
-   {
-    "title": "Engineer Associate Engineer – AI – Automation Engineer",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Engineer-Associate-Engineer---AI---Automation-Engineer_JR105692",
     "updated": ""
    },
    {
@@ -1736,12 +1736,6 @@
     "updated": ""
    },
    {
-    "title": "Design Methodology – Principal DRAM Power Integrity Engineer",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Design-Methodology---Principal-DRAM-Power-Integrity-Engineer_JR97282",
-    "updated": ""
-   },
-   {
     "title": "Global Quality FrontEnd Central Quality Assurance Remote Operation Control Engineer",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Global-Quality-FrontEnd-Central-Quality-Assurance-Remote-Operation-Control-Engineer_JR106148",
@@ -1829,12 +1823,6 @@
     "title": "Senior Staff Product Development",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Staff-Product-Development_JR104825",
-    "updated": ""
-   },
-   {
-    "title": "Staff Engineer – Data",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Engineer--Data_JR100578",
     "updated": ""
    },
    {
@@ -1931,12 +1919,6 @@
     "title": "Sr Engineer – IT EIS Unix",
     "location": "Hyderabad, Phoenix Aquila India",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Sr-Engineer--IT-EIS-Unix_JR94626",
-    "updated": ""
-   },
-   {
-    "title": "Sr Engineer – DEMQRA WLR",
-    "location": "Hyderabad, Phoenix Aquila India",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Sr-Engineer---DEMQRA-WLR_JR92824",
     "updated": ""
    },
    {
@@ -2196,15 +2178,159 @@
   ],
   "invesco": [
    {
-    "title": "Principal – Data Management",
+    "title": "Senior Compliance Analyst",
     "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Principal--Data-Management_R-14598-1",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Compliance-Analyst_R-15987",
+    "updated": ""
+   },
+   {
+    "title": "Sr Reporting Analyst",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Sr-Reporting-Analyst_R-15854",
+    "updated": ""
+   },
+   {
+    "title": "FOO Analyst II – Platform Management",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/FOO-Analyst-II--Platform-Management_R-15487",
+    "updated": ""
+   },
+   {
+    "title": "Adv Eng II – Invest Tech",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Adv-Eng-II--Invest-Tech_R-15616",
+    "updated": ""
+   },
+   {
+    "title": "Adv Eng II – Invest Tech",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Adv-Eng-II--Invest-Tech_R-16118",
+    "updated": ""
+   },
+   {
+    "title": "Lead – FDAC",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Lead---FDAC_R-16150",
+    "updated": ""
+   },
+   {
+    "title": "Assistant Manager – IT Audit",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Assistant-Manager---IT-Audit_R-16292-1",
     "updated": ""
    },
    {
     "title": "Senior Analyst – FP A",
     "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Analyst--FP-A_R-14859",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Analyst--FP-A_R-16127",
+    "updated": ""
+   },
+   {
+    "title": "Advanced Engineer II – Invest Tech",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Advanced-Engineer-II--Invest-Tech_R-15750-1",
+    "updated": ""
+   },
+   {
+    "title": "Senior Analyst – ServiceNow IRM",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Analyst--ServiceNow-IRM_R-15836",
+    "updated": ""
+   },
+   {
+    "title": "Engineer II – Security Engineering",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Engineer-II---Security-Engineering_R-16313",
+    "updated": ""
+   },
+   {
+    "title": "Engineer II Security Engineering",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Engineer-II-Security-Engineering_R-16063",
+    "updated": ""
+   },
+   {
+    "title": "Eng II – Eng Run",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Eng-II--Eng-Run_R-15667-1",
+    "updated": ""
+   },
+   {
+    "title": "Advanced Engineer I – Data – Analytics",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Advanced-Engineer-I--Data---Analytics_R-14631",
+    "updated": ""
+   },
+   {
+    "title": "HR Advisor",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/HR-Advisor_R-16316",
+    "updated": ""
+   },
+   {
+    "title": "Compliance Analyst",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Compliance-Analyst_R-16309-1",
+    "updated": ""
+   },
+   {
+    "title": "Sr Business Analyst – Change Management",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Sr-Business-Analyst---Change-Management_R-14498",
+    "updated": ""
+   },
+   {
+    "title": "Sr Analyst – Reg Reporting",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Sr-Analyst--Reg-Reporting_R-16112",
+    "updated": ""
+   },
+   {
+    "title": "Adv Engineer II – Digital Dist – Ent Eng",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Adv-Engineer-II--Digital-Dist---Ent-Eng_R-15979",
+    "updated": ""
+   },
+   {
+    "title": "Sr Business Analyst II – Digital Dist – Ent Eng",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Sr-Business-Analyst-II--Digital-Dist---Ent-Eng_R-15977",
+    "updated": ""
+   },
+   {
+    "title": "Adv Engineer II – Digital Dist – Ent Eng",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Adv-Engineer-II--Digital-Dist---Ent-Eng_R-15980",
+    "updated": ""
+   },
+   {
+    "title": "Engineer II – Digital Dist – Ent Eng",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Engineer-II--Digital-Dist---Ent-Eng_R-16034",
+    "updated": ""
+   },
+   {
+    "title": "Sr Eng II – Invest Tech",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Sr-Eng-II--Invest-Tech_R-15964",
+    "updated": ""
+   },
+   {
+    "title": "Principal – Reg Reporting",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Principal--Reg-Reporting_R-16120",
+    "updated": ""
+   },
+   {
+    "title": "Senior Analyst – Client Analytics",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Analyst--Client-Analytics_R-14841",
+    "updated": ""
+   },
+   {
+    "title": "Principal – Data Management",
+    "location": "Hyderabad Telangana",
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Principal--Data-Management_R-14598-1",
     "updated": ""
    },
    {
@@ -2226,45 +2352,9 @@
     "updated": ""
    },
    {
-    "title": "Senior Compliance Analyst",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Compliance-Analyst_R-15987",
-    "updated": ""
-   },
-   {
-    "title": "Senior Analyst – FP A",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Analyst--FP-A_R-16127",
-    "updated": ""
-   },
-   {
     "title": "Principal Engineer I – BI – Analytics",
     "location": "Hyderabad Telangana",
     "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Principal-Engineer-I--BI---Analytics_R-13952",
-    "updated": ""
-   },
-   {
-    "title": "Team Lead – FPM",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Team-Lead---FPM_R-15724",
-    "updated": ""
-   },
-   {
-    "title": "Reporting Analyst II",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Reporting-Analyst-II_R-15405",
-    "updated": ""
-   },
-   {
-    "title": "Sr Reporting Analyst",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Sr-Reporting-Analyst_R-15854",
-    "updated": ""
-   },
-   {
-    "title": "Quantitative Analyst",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Quantitative-Analyst_R-15490",
     "updated": ""
    },
    {
@@ -2277,30 +2367,6 @@
     "title": "Advanced Data Steward I – Distribution Data Office",
     "location": "Hyderabad Telangana",
     "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Advanced-Data-Steward-I--Distribution-Data-Office_R-15510",
-    "updated": ""
-   },
-   {
-    "title": "Senior Analyst – ServiceNow IRM",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Analyst--ServiceNow-IRM_R-15836",
-    "updated": ""
-   },
-   {
-    "title": "Associate Analyst – Delivery Strategy Services",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Associate-Analyst--Delivery-Strategy-Services_R-16133",
-    "updated": ""
-   },
-   {
-    "title": "Senior Email Developer",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Email-Developer_R-16044",
-    "updated": ""
-   },
-   {
-    "title": "Sr Client Reporting Analyst",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Sr-Client-Reporting-Analyst_R-16113",
     "updated": ""
    },
    {
@@ -2328,21 +2394,9 @@
     "updated": ""
    },
    {
-    "title": "Senior Analyst – Enterprise Incident Management",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Senior-Analyst--Enterprise-Incident-Management_R-15833",
-    "updated": ""
-   },
-   {
     "title": "Assistant Manager Client Reporting",
     "location": "Hyderabad Telangana",
     "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Assistant-Manager-Client-Reporting_R-16010",
-    "updated": ""
-   },
-   {
-    "title": "Sr Analyst I",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Sr-Analyst-I_R-13187",
     "updated": ""
    },
    {
@@ -2406,24 +2460,6 @@
     "updated": ""
    },
    {
-    "title": "Prin Eng I – Invest Tech",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Prin-Eng-I--Invest-Tech_R-13551",
-    "updated": ""
-   },
-   {
-    "title": "Adv Software Engineer II – Enterprise Practices",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Adv-Software-Engineer-II--Enterprise-Practices_R-14539",
-    "updated": ""
-   },
-   {
-    "title": "Associate Director – Private Markets Operations",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Associate-Director---Private-Markets-Operations_R-11918",
-    "updated": ""
-   },
-   {
     "title": "Associate Director – RTR",
     "location": "Hyderabad Telangana",
     "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Associate-Director--RTR_R-13568",
@@ -2436,21 +2472,9 @@
     "updated": ""
    },
    {
-    "title": "Adv Analyst Bus Cont",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Adv-Analyst-Bus-Cont_R-15031-1",
-    "updated": ""
-   },
-   {
     "title": "Specialist – Reg Reporting",
     "location": "Hyderabad Telangana",
     "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Specialist--Reg-Reporting_R-13295",
-    "updated": ""
-   },
-   {
-    "title": "Head of Legal – India",
-    "location": "Hyderabad Telangana",
-    "url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Hyderabad-Telangana/Head-of-Legal--India_R-14033",
     "updated": ""
    }
   ],
@@ -3430,12 +3454,6 @@
     "updated": ""
    },
    {
-    "title": "Senior Product Analyst",
-    "location": "Hyderabad IND",
-    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Senior-Product-Analyst_R34060",
-    "updated": ""
-   },
-   {
     "title": "Senior Systems Engineer – Network Engineer",
     "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
     "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Senior-Systems-Engineer--Network-Engineer_R33536",
@@ -3559,12 +3577,6 @@
     "title": "Sr Platform Engineer – Streaming Messaging Systems",
     "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
     "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Sr-Platform-Engineer---Streaming-Messaging-Systems_R33594",
-    "updated": ""
-   },
-   {
-    "title": "Disaster Recovery Engineer",
-    "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
-    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Disaster-Recovery-Engineer_R33576",
     "updated": ""
    },
    {
@@ -3735,6 +3747,12 @@
    }
   ],
   "genpact": [
+   {
+    "title": "Tech Associate – Service Desk 5A",
+    "location": "1401 G India 14 45 Uppal STPI Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Tech-Associate--Service-Desk-5A_JR10040732-2",
+    "updated": ""
+   },
    {
     "title": "Analyst – Domain Analytics – Supply Chain – Procurement 5A",
     "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
@@ -3916,6 +3934,24 @@
     "updated": ""
    },
    {
+    "title": "Tech Associate – Service Desk 5A",
+    "location": "1401 G India 14 45 Uppal STPI Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Tech-Associate--Service-Desk-5A_JR10040732",
+    "updated": ""
+   },
+   {
+    "title": "Sr Developer – SAP 4B",
+    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Developer--SAP-4B_JR10042082",
+    "updated": ""
+   },
+   {
+    "title": "Sr Tech Lead – Cybersecurity 4D",
+    "location": "1401 G India 2FL 14 46 Phoenix Tower Uppal Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-2FL-14-46-Phoenix-Tower-Uppal-Hyderabad/Sr-Tech-Lead--Cybersecurity-4D_JR10042066",
+    "updated": ""
+   },
+   {
     "title": "Lead – Sales Support 3",
     "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
     "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Lead---Sales-Support-3_JR10042018",
@@ -3973,102 +4009,6 @@
     "title": "Leader – Cybersecurity 2",
     "location": "1401 G India 2FL 14 46 Phoenix Tower Uppal Hyderabad",
     "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-2FL-14-46-Phoenix-Tower-Uppal-Hyderabad/Leader--Cybersecurity-2_JR10041973",
-    "updated": ""
-   },
-   {
-    "title": "Leader – Cybersecurity 2",
-    "location": "1401 G India 2FL 14 46 Phoenix Tower Uppal Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-2FL-14-46-Phoenix-Tower-Uppal-Hyderabad/Leader--Cybersecurity-2_JR10041970",
-    "updated": ""
-   },
-   {
-    "title": "Leader – Cybersecurity 2",
-    "location": "1401 G India 2FL 14 46 Phoenix Tower Uppal Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-2FL-14-46-Phoenix-Tower-Uppal-Hyderabad/Leader--Cybersecurity-2_JR10041968",
-    "updated": ""
-   },
-   {
-    "title": "Principal Consultant – EPM 4C",
-    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Principal-Consultant--EPM-4C_JR10041933",
-    "updated": ""
-   },
-   {
-    "title": "Tech Lead – Application Development 4C",
-    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Tech-Lead--Application-Development-4C_JR10037514-1",
-    "updated": ""
-   },
-   {
-    "title": "Sr Data Engineer 4B",
-    "location": "1401 G India 14 45 Uppal STPI Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Sr-Data-Engineer-4B_JR10041906",
-    "updated": ""
-   },
-   {
-    "title": "Sr Data Architect 3",
-    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Data-Architect-3_JR10041894",
-    "updated": ""
-   },
-   {
-    "title": "Principal AI Engineer 3",
-    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Principal-AI-Engineer-3_JR10041891-1",
-    "updated": ""
-   },
-   {
-    "title": "Director – Data Engineering 3",
-    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Director--Data-Engineering-3_JR10041888",
-    "updated": ""
-   },
-   {
-    "title": "Data Architect 4D",
-    "location": "1401 G India 14 45 Uppal LR STPI Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Data-Architect-4D_JR10041881",
-    "updated": ""
-   },
-   {
-    "title": "Delivery Director – Data and AI 3",
-    "location": "1401 G India 14 45 Uppal LR STPI Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Delivery-Director--Data-and-AI-3_JR10041879",
-    "updated": ""
-   },
-   {
-    "title": "Delivery Director – Data and AI 3",
-    "location": "1401 G India 14 45 Uppal LR STPI Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Delivery-Director--Data-and-AI-3_JR10041877",
-    "updated": ""
-   },
-   {
-    "title": "Tech Lead – Cloud – Infra Services 4C",
-    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Tech-Lead--Cloud---Infra-Services-4C_JR10041854",
-    "updated": ""
-   },
-   {
-    "title": "Tech Associate – Service Desk 5A",
-    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Tech-Associate--Service-Desk-5A_JR10041844",
-    "updated": ""
-   },
-   {
-    "title": "Analyst – Service Desk 5B",
-    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Analyst--Service-Desk-5B_JR10041847",
-    "updated": ""
-   },
-   {
-    "title": "Full stack Engineer 4A",
-    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Full-stack-Engineer-4A_JR10041835",
-    "updated": ""
-   },
-   {
-    "title": "Delivery Manager – Data Engineering 4D",
-    "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
-    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Delivery-Manager--Data-Engineering-4D_JR10041831",
     "updated": ""
    }
   ],
@@ -4142,51 +4082,27 @@
   ],
   "gsk": [
    {
-    "title": "Senior Principal – RTE",
+    "title": "Senior Principal – Cloud Platform Engineer – Storage – Backup",
     "location": "Hyderabad Wework Krishe Emerald",
-    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---RTE_449024",
+    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Cloud-Platform-Engineer---Storage---Backup_449181",
     "updated": ""
    },
    {
-    "title": "Senior Principal – SN Automation Engineering Architect",
+    "title": "Associate Director – Product Owner – Dev – Integration",
     "location": "Hyderabad Wework Krishe Emerald",
-    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---SN-Automation-Engineering-Architect_448648",
+    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Associate-Director--Product-Owner---Dev---Integration_448820",
     "updated": ""
    },
    {
-    "title": "Senior Principal – Product Owner Wifi LAN",
-    "location": "Hyderabad Wework Krishe Emerald",
-    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner-Wifi-LAN_449026",
+    "title": "Engineer – Technical SME – EHS – Sustainability",
+    "location": "India, Telangana, Hyderabad",
+    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/India---Telangana---Hyderabad/Engineer---Technical-SME--EHS---Sustainability_451054",
     "updated": ""
    },
    {
-    "title": "Senior Principal – Product Owner Perimeter",
+    "title": "Senior Principal – Platform Architect WAN SDWAN",
     "location": "Hyderabad Wework Krishe Emerald",
-    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner-Perimeter_449173",
-    "updated": ""
-   },
-   {
-    "title": "Principal – Platform Engineer Segmentation",
-    "location": "Hyderabad Wework Krishe Emerald",
-    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Principal---Platform-Engineer-Segmentation_449172-1",
-    "updated": ""
-   },
-   {
-    "title": "Principal Network Automation Engineer",
-    "location": "Hyderabad Wework Krishe Emerald",
-    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Principal-Network-Automation-Engineer_449170",
-    "updated": ""
-   },
-   {
-    "title": "Director – HR Domain Architect",
-    "location": "Hyderabad Wework Krishe Emerald",
-    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Director--HR-Domain-Architect_448805",
-    "updated": ""
-   },
-   {
-    "title": "Associate Director – Product Owner – Global Mobility Restructuring",
-    "location": "Hyderabad Wework Krishe Emerald",
-    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Associate-Director--Product-Owner---Global-Mobility-Restructuring_448821",
+    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Platform-Architect-WAN-SDWAN_449042",
     "updated": ""
    }
   ],
@@ -5005,9 +4921,7 @@
  ],
  "failed": {
   "accenture": "HTTP Error 429: Too Many Requests",
-  "micron": "HTTP Error 429: Too Many Requests",
   "roche": "HTTP Error 429: Too Many Requests",
-  "invesco": "HTTP Error 429: Too Many Requests",
   "lloyds": "HTTP Error 429: Too Many Requests",
   "msd": "HTTP Error 429: Too Many Requests",
   "vanguard": "HTTP Error 429: Too Many Requests",
@@ -5015,7 +4929,6 @@
   "jnj": "HTTP Error 429: Too Many Requests",
   "bofa": "HTTP Error 429: Too Many Requests",
   "amgen": "HTTP Error 429: Too Many Requests",
-  "gsk": "HTTP Error 429: Too Many Requests",
   "rtx": "HTTP Error 429: Too Many Requests",
   "statestreet": "HTTP Error 429: Too Many Requests",
   "sanofi": "HTTP Error 429: Too Many Requests",
@@ -5026,7 +4939,6 @@
   "broadcom": "HTTP Error 429: Too Many Requests",
   "thomsonreuters": "HTTP Error 429: Too Many Requests",
   "cadence": "HTTP Error 429: Too Many Requests",
-  "salesforce": "<urlopen error [Errno 104] Connection reset by peer>",
   "hitachi": "HTTP Error 429: Too Many Requests",
   "elevance": "HTTP Error 429: Too Many Requests",
   "pg": "HTTP Error 429: Too Many Requests",
@@ -5035,6 +4947,6 @@
   "carrier": "HTTP Error 429: Too Many Requests",
   "zoetis": "HTTP Error 429: Too Many Requests",
   "s-p-global": "HTTP Error 429: Too Many Requests",
-  "analogdevices": "HTTP Error 429: Too Many Requests"
+  "gehc": "HTTP Error 429: Too Many Requests"
  }
 }
