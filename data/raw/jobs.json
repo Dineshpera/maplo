@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25",
+ "fetched_at": "2026-12-26",
  "companies": {
   "highradius": [
    {
@@ -11,13 +11,13 @@
    {
     "title": "Agent Product Builder",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7734235003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7734268003",
     "updated": "2026-11-26"
    },
    {
     "title": "Agent Product Builder",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7734268003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7734235003",
     "updated": "2026-11-26"
    },
    {
@@ -47,14 +47,14 @@
    {
     "title": "Forward Deployed Architect II",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7811494003",
-    "updated": "2026-11-26"
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7608479003",
+    "updated": "2026-09-24"
    },
    {
     "title": "Forward Deployed Architect II",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7608479003",
-    "updated": "2026-09-24"
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7807744003",
+    "updated": "2026-11-26"
    },
    {
     "title": "Forward Deployed Architect II",
@@ -65,7 +65,7 @@
    {
     "title": "Forward Deployed Architect II",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7807744003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7811494003",
     "updated": "2026-11-26"
    },
    {
@@ -95,13 +95,13 @@
    {
     "title": "Functional Consultant (M&A)",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7732931003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7732917003",
     "updated": "2026-11-26"
    },
    {
     "title": "Functional Consultant (M&A)",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7732917003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7732931003",
     "updated": "2026-11-26"
    },
    {
@@ -3291,6 +3291,12 @@
   ],
   "factset": [
    {
+    "title": "Senior Product Analyst",
+    "location": "Hyderabad IND",
+    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Senior-Product-Analyst_R34060",
+    "updated": ""
+   },
+   {
     "title": "Director – Engineering AI Evaluation – Quality",
     "location": "India Hyderabad DVS SEZ 1  Orion B4 FL 78911 Hyderabad, Divyasree 3",
     "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Director--Engineering-AI-Evaluation---Quality_R33279",
@@ -3455,15 +3461,69 @@
   ],
   "jnj": [
    {
-    "title": "Senior Manager Clinical Data Acquisition Leader – External Data – Hyderabad Bangalore Mumbai",
+    "title": "Senior Manager – Research IT Systems",
     "location": "Hyderabad Andhra Pradesh India",
-    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/Senior-Manager-Clinical-Data-Acquisition-Leader--External-Data----Hyderabad-Bangalore-Mumbai_R-116532",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/Senior-Manager--Research-IT-Systems_R-113425",
     "updated": ""
    },
    {
-    "title": "IMFT Technical Product Manager",
+    "title": "Senior Manager – Forward Deployed Engineer – Platform Engineering",
     "location": "Hyderabad Andhra Pradesh India",
-    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/IMFT-Technical-Product-Manager_R-103996",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/Senior-Manager--Forward-Deployed-Engineer--Platform-Engineering_R-097879",
+    "updated": ""
+   },
+   {
+    "title": "Director – Data Management – Central Monitoring Methods",
+    "location": "Hyderabad Andhra Pradesh India",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/Director--Data-Management---Central-Monitoring-Methods_R-114417-2",
+    "updated": ""
+   },
+   {
+    "title": "Manager – Forward Deployed Engineer – Data – Intelligence",
+    "location": "Hyderabad Andhra Pradesh India",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/Manager--Forward-Deployed-Engineer--Data---Intelligence_R-116838",
+    "updated": ""
+   },
+   {
+    "title": "Zonal Account Manager – Digital Surgery",
+    "location": "Hyderabad Andhra Pradesh India",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/Zonal-Account-Manager---Digital-Surgery_R-117352",
+    "updated": ""
+   },
+   {
+    "title": "IMFT TPO Sr Analyst",
+    "location": "Hyderabad Andhra Pradesh India",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/IMFT-TPO-Sr-Analyst_R-117171",
+    "updated": ""
+   },
+   {
+    "title": "Business Analyst IMFT Finance Data – Analytics",
+    "location": "Hyderabad Andhra Pradesh India",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/Business-Analyst-IMFT-Finance-Data---Analytics_R-116925",
+    "updated": ""
+   },
+   {
+    "title": "Senior Principal Data Scientist",
+    "location": "Hyderabad Andhra Pradesh India",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/Senior-Principal-Data-Scientist_R-105144",
+    "updated": ""
+   },
+   {
+    "title": "Principal Data Scientist – GenAI – Global Development",
+    "location": "Hyderabad Andhra Pradesh India",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/Principal-Data-Scientist--GenAI---Global-Development_R-113180",
+    "updated": ""
+   },
+   {
+    "title": "Senior External Data Acquisition Expert – Hyderabad Bangalore Mumbai",
+    "location": "Hyderabad Andhra Pradesh India",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/Senior-External-Data-Acquisition-Expert---Hyderabad-Bangalore-Mumbai_R-116667",
+    "updated": ""
+   },
+   {
+    "title": "Senior Manager Clinical Data Acquisition Leader – External Data – Hyderabad Bangalore Mumbai",
+    "location": "Hyderabad Andhra Pradesh India",
+    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/Senior-Manager-Clinical-Data-Acquisition-Leader--External-Data----Hyderabad-Bangalore-Mumbai_R-116532",
     "updated": ""
    },
    {
@@ -3482,18 +3542,6 @@
     "title": "Senior Manager – Platform Engineering",
     "location": "Hyderabad Andhra Pradesh India",
     "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/Senior-Manager---Platform-Engineering_R-112259",
-    "updated": ""
-   },
-   {
-    "title": "SAP Datasphere Lead",
-    "location": "Hyderabad Andhra Pradesh India",
-    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/SAP-Datasphere-Lead_R-109995",
-    "updated": ""
-   },
-   {
-    "title": "TPO Platform Automation Integration – Manager",
-    "location": "Hyderabad Andhra Pradesh India",
-    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Hyderabad-Andhra-Pradesh-India/TPO-Platform-Automation-Integration--Manager_R-111482",
     "updated": ""
    },
    {
@@ -3762,6 +3810,12 @@
     "title": "Interns",
     "location": "1401 G India Floor 1 to 12 Hafeezpet Phoenix Hyderabad",
     "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Interns_JR10030422",
+    "updated": ""
+   },
+   {
+    "title": "Interns",
+    "location": "1401 G India 14 45 Uppal STPI Hyderabad",
+    "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Interns_JR10025124",
     "updated": ""
    },
    {
@@ -4660,13 +4714,16 @@
   "invesco": "HTTP Error 429: Too Many Requests",
   "lloyds": "HTTP Error 429: Too Many Requests",
   "msd": "HTTP Error 429: Too Many Requests",
+  "vanguard": "HTTP Error 429: Too Many Requests",
   "pwc": "HTTP Error 429: Too Many Requests",
-  "jnj": "HTTP Error 429: Too Many Requests",
+  "bofa": "HTTP Error 429: Too Many Requests",
   "amgen": "HTTP Error 429: Too Many Requests",
   "gsk": "HTTP Error 429: Too Many Requests",
   "rtx": "HTTP Error 429: Too Many Requests",
   "statestreet": "HTTP Error 429: Too Many Requests",
   "sanofi": "HTTP Error 429: Too Many Requests",
+  "evernorth": "HTTP Error 429: Too Many Requests",
+  "novartis": "HTTP Error 429: Too Many Requests",
   "medtronic": "HTTP Error 429: Too Many Requests",
   "broadridge": "HTTP Error 429: Too Many Requests",
   "broadcom": "HTTP Error 429: Too Many Requests",
@@ -4677,6 +4734,7 @@
   "pg": "HTTP Error 429: Too Many Requests",
   "marvell": "HTTP Error 429: Too Many Requests",
   "lseg": "HTTP Error 429: Too Many Requests",
+  "carrier": "HTTP Error 429: Too Many Requests",
   "zoetis": "HTTP Error 429: Too Many Requests",
   "s-p-global": "HTTP Error 429: Too Many Requests",
   "gehc": "HTTP Error 429: Too Many Requests",
