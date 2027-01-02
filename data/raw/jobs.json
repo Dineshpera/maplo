@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01",
+ "fetched_at": "2027-01-02",
  "companies": {
   "highradius": [
    {
@@ -89,13 +89,13 @@
    {
     "title": "Functional Consultant (M&A)",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7732917003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7732931003",
     "updated": "2026-11-26"
    },
    {
     "title": "Functional Consultant (M&A)",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7732931003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=7732917003",
     "updated": "2026-11-26"
    },
    {
@@ -119,13 +119,13 @@
    {
     "title": "Project Manager",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8226402003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8042806003",
     "updated": "2026-12-07"
    },
    {
     "title": "Project Manager",
     "location": "Hyderabad, Telangana, India",
-    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8042806003",
+    "url": "https://www.highradius.com/about/careers-list/?gh_jid=8226402003",
     "updated": "2026-12-07"
    },
    {
@@ -344,7 +344,7 @@
     "title": "Lead - Product Specialist",
     "location": "Hyderabad, Telangana, India",
     "url": "https://job-boards.greenhouse.io/zenoti/jobs/6690086003",
-    "updated": "2026-11-27"
+    "updated": "2027-01-02"
    },
    {
     "title": "Lead Reliability Engineer - Network and Security",
@@ -391,6 +391,12 @@
    {
     "title": "Senior Implementation Consultant",
     "location": "Hyderabad, Telangana, India",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7795653003",
+    "updated": "2026-11-27"
+   },
+   {
+    "title": "Senior Implementation Consultant",
+    "location": "Hyderabad, Telangana, India",
     "url": "https://job-boards.greenhouse.io/zenoti/jobs/7799421003",
     "updated": "2026-11-27"
    },
@@ -398,12 +404,6 @@
     "title": "Senior Implementation Consultant",
     "location": "Hyderabad, Telangana, India",
     "url": "https://job-boards.greenhouse.io/zenoti/jobs/7821167003",
-    "updated": "2026-11-27"
-   },
-   {
-    "title": "Senior Implementation Consultant",
-    "location": "Hyderabad, Telangana, India",
-    "url": "https://job-boards.greenhouse.io/zenoti/jobs/7795653003",
     "updated": "2026-11-27"
    },
    {
@@ -464,7 +464,7 @@
     "title": "Vice President, Product Marketing",
     "location": "Hyderabad, Telangana, India",
     "url": "https://job-boards.greenhouse.io/zenoti/jobs/8203044003",
-    "updated": "2026-11-27"
+    "updated": "2027-01-02"
    }
   ],
   "tide": [
@@ -4133,15 +4133,15 @@
   ],
   "medtronic": [
    {
-    "title": "IT Developer",
-    "location": "Nanakramguda Hyderabad India",
-    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Nanakramguda-Hyderabad-India/IT-Developer_R68793-2",
+    "title": "Area Manager – Cardiac Surgery",
+    "location": "Hyderabad Andhra Pradesh India",
+    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Hyderabad-Andhra-Pradesh-India/Area-Manager---Cardiac-Surgery_R82982-2",
     "updated": ""
    },
    {
-    "title": "Associate IT Developer – LLM Engineer",
-    "location": "Nanakramguda Hyderabad India",
-    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Nanakramguda-Hyderabad-India/Associate-IT-Developer---LLM-Engineer_R83835-1",
+    "title": "Area Manager – Coronary Vascular",
+    "location": "Hyderabad Andhra Pradesh India",
+    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Hyderabad-Andhra-Pradesh-India/Area-Manager---Coronary-Vascular_R81494-1",
     "updated": ""
    }
   ],
@@ -4640,16 +4640,18 @@
   "roche": "HTTP Error 429: Too Many Requests",
   "invesco": "HTTP Error 429: Too Many Requests",
   "lloyds": "HTTP Error 429: Too Many Requests",
+  "msd": "HTTP Error 429: Too Many Requests",
   "vanguard": "HTTP Error 429: Too Many Requests",
   "pwc": "HTTP Error 429: Too Many Requests",
+  "jnj": "HTTP Error 429: Too Many Requests",
   "bofa": "HTTP Error 429: Too Many Requests",
   "amgen": "HTTP Error 429: Too Many Requests",
   "gsk": "HTTP Error 429: Too Many Requests",
   "rtx": "HTTP Error 429: Too Many Requests",
   "statestreet": "HTTP Error 429: Too Many Requests",
   "sanofi": "HTTP Error 429: Too Many Requests",
+  "evernorth": "HTTP Error 429: Too Many Requests",
   "novartis": "HTTP Error 429: Too Many Requests",
-  "medtronic": "HTTP Error 429: Too Many Requests",
   "broadridge": "HTTP Error 429: Too Many Requests",
   "broadcom": "HTTP Error 429: Too Many Requests",
   "thomsonreuters": "HTTP Error 429: Too Many Requests",
@@ -4662,7 +4664,6 @@
   "carrier": "HTTP Error 429: Too Many Requests",
   "zoetis": "HTTP Error 429: Too Many Requests",
   "s-p-global": "HTTP Error 429: Too Many Requests",
-  "gehc": "HTTP Error 429: Too Many Requests",
-  "analogdevices": "HTTP Error 429: Too Many Requests"
+  "gehc": "HTTP Error 429: Too Many Requests"
  }
 }
